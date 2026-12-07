@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """
 Universidad Nacional Abierta y a Distancia - UNAD
 Curso: Fundamentos de Programación (213022)
